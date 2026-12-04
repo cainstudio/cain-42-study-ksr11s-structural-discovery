@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr11s-structural-discovery-2026-12-01": {
+   "seal_label": "OMEGA-000001602",
+   "seal_number": 1602,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "415c22b8d0120f04478ccd442fa3b06138636f72021973370fccdfe2e4035138",
+   "verifier": "verify_ksr11s_offline.py: exit 0 \u00b7 {\"checks\": 12, \"errors\": [], \"ok\": true, \"recomputed_H1\": 0.186632, \"recomputed_H4\": 0.197374, \"recomputed_H8\": 0.143121}",
+   "ip_flagged": 0,
+   "decision_id": "fd_267b4588954c4583ae302508",
+   "sealed_at": "2026-12-01T21:31:27Z",
+   "bundle": "https://clawx.click/evidence/ksr11s-structural-discovery-2026-12-01/"
+  }
+ }
+}

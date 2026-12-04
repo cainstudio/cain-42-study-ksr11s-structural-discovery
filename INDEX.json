@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr11s-structural-discovery-2026-12-01",
+  "seal": "OMEGA-000001602",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T21:31:27Z",
+  "sealed_merkle_root": "415c22b8d0120f04478ccd442fa3b06138636f72021973370fccdfe2e4035138",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ }
+]
