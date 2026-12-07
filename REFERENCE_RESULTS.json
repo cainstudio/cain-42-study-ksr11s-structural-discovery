@@ -1,0 +1,30 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 1,
+  "PASS": 1,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 1,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "ksr11s-structural-discovery-2026-12-01",
+   "seal": "OMEGA-000001602",
+   "listing": "MANIFEST.json",
+   "files_verified": 6,
+   "verifier": "verify_ksr11s_offline.py",
+   "tail": "{\"checks\": 12, \"errors\": [], \"ok\": true, \"recomputed_H1\": 0.186632, \"recomputed_H4\": 0.197374, \"recomputed_H8\": 0.143121}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.14
+  }
+ ]
+}
